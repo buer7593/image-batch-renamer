@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.log
+exe-test.*.txt
+周报-*.png
+交接文档.md
+ImageBatchRenamer.ps1
