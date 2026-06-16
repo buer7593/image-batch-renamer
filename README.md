@@ -1,10 +1,10 @@
-# 图片批量命名工具
+﻿# 图片批量命名工具
 
 这是一个 Windows 本地图片批量重命名工具，使用 C# WinForms 开发。工具支持批量导入图片、配置命名规则、预览新旧文件名、检测命名冲突、执行批量重命名和撤销上一次操作。
 
 ## 项目信息
 
-- 本地项目位置：`G:\Wrok\工具目录\图片批量命名工具`
+- 本地项目位置：`G:\Wrok\提效工具目录\图片批量命名工具`
 - GitHub 私有仓库：`https://github.com/buer7593/image-batch-renamer`
 - 主要源码：`src\Program.cs`
 - 构建产物：`bin\图片批量命名工具.exe`
@@ -59,7 +59,7 @@ run.bat
 在 PowerShell 中执行：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "G:\Wrok\工具目录\图片批量命名工具\build-exe.ps1"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "G:\Wrok\提效工具目录\图片批量命名工具\build-exe.ps1"
 ```
 
 也可以双击：
@@ -85,7 +85,7 @@ bin\图片批量命名工具.exe
 或在 PowerShell 中执行：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "G:\Wrok\工具目录\图片批量命名工具\InstallContextMenu.ps1"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "G:\Wrok\提效工具目录\图片批量命名工具\InstallContextMenu.ps1"
 ```
 
 安装后支持：
